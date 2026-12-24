@@ -1,6 +1,7 @@
 <p align="center"><img src="docs/icon.png" width="128" alt=""></p>
 <h1 align="center">Ostro</h1>
 <p align="center">Остров с питомцем и жесты по краям тачпада для Windows 10 и 11</p>
+<p align="center"><a href="https://github.com/Ostro17/Ostro/releases/latest"><img src="https://img.shields.io/github/downloads/Ostro17/Ostro/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&amp;color=8FE3FF" alt="Скачиваний"></a></p>
 
 ![Окно установки и иконка, макет](docs/install.png)
 
