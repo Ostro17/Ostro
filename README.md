@@ -1,7 +1,13 @@
 <p align="center"><img src="docs/icon.png" width="128" alt=""></p>
 <h1 align="center">Ostro</h1>
 <p align="center">Остров с питомцем и жесты по краям тачпада для Windows 10 и 11</p>
-<p align="center"><a href="https://github.com/Ostro17/Ostro/releases/latest"><img src="https://img.shields.io/github/downloads/Ostro17/Ostro/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&amp;color=8FE3FF" alt="Скачиваний"></a></p>
+<p align="center">
+<a href="https://github.com/Ostro17/Ostro/releases/latest"><img src="https://img.shields.io/github/downloads/Ostro17/Ostro/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&amp;color=8FE3FF" alt="Скачиваний"></a>
+<a href="https://github.com/Ostro17/Ostro/releases/latest"><img src="https://img.shields.io/github/v/release/Ostro17/Ostro?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&amp;color=8FE3FF" alt="Версия"></a>
+<img src="https://img.shields.io/badge/Windows-10%20%7C%2011-8FE3FF" alt="Windows 10 и 11">
+<img src="https://img.shields.io/badge/%D1%86%D0%B5%D0%BD%D0%B0-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-8FE3FF" alt="Бесплатно">
+<a href="https://send.monobank.ua/jar/6q2uWFnzwv"><img src="https://img.shields.io/badge/%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-monobank-FFB38A" alt="Поддержать"></a>
+</p>
 
 ![Окно установки и иконка, макет](docs/install.png)
 
