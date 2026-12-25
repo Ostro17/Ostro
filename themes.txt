@@ -1,4 +1,15 @@
-# Темы от подписчиков для Ostro. Одна строка = одна тема: код и ник автора.
-# Первая тема сверху считается темой недели.
-# Пример строки (уберите решётку и вставьте настоящий код): 
-# OSTRO-код_из_комментария @ник
+# Темы каталога Ostro: код темы и ник автора, одна на строку.
+# Первая тема сверху считается темой недели, новые добавляйте следом за ней.
+# Строка, которая начинается с решётки, не читается.
+OSTRO-AR3QodC10LLQtdGA0L3QvtC1INGB0LjRj9C90LjQtQcHGiQUUkp89ckjVNj_8NFN @Ostro
+OSTRO-AQjQndC10L7QvQcSBitKD17_X9IcVI3z_6-5 @Ostro
+OSTRO-ARDQmtCw0L_Rg9GH0LjQvdC-ByocFFxAMPLHmipU__DcPBI @Ostro
+OSTRO-ARfQodCw0LrRg9GA0LAg0L3QvtGH0YzRjgciEB9qK07_nsQgVP_h7Bui @Ostro
+OSTRO-AQ7Qk9C70YPQsdC40L3QsAcDEh8LPF1cyP85VNTw_yVe @Ostro
+OSTRO-AQ7Qm9C40LzQvtC90LDQtAcrJgZbUxL_5FwZVP_5z4Po @Ostro
+OSTRO-ARPQnNGP0YLQvdGL0Lkg0LvRkdC0BwsiJh9VWIzw5C5U4__7c5I @Ostro
+OSTRO-AQzQktGD0LvQutCw0L0HGQgHaxwQ_3pFJ1T_2cLvlw @Ostro
+OSTRO-AQ7Qp9C10YDQvdC40LrQsAcUEDM6L4anm_8jVOfi_1UH @Ostro
+OSTRO-ARDQotC10YDQvNC40L3QsNC7BQUKBjn_eipUtv_LtJI @Ostro
+OSTRO-AQrQn9C10YHQvtC6ByskGF5OL_DPihxU__PWhwY @Ostro
+OSTRO-ARzQk9GA0LDRhNC40YIg0Lgg0LfQvtC70L7RgtC-BxISFCwqJujCajJU9-nEdk0 @Ostro
